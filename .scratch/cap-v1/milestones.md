@@ -119,6 +119,8 @@ Accepted: **v1.1 整体验收通过（2026-11-10）** —— 滚动截图 / OCR 
 - [x] **v0.1.1 已发布并确认**（2026-11-13）：版本号 0.1.1 / build 2，CHANGELOG 自动带进 Release notes；GitHub Actions 全绿，Release 已包含 dmg + zip + SHA256
   - Release: <https://github.com/seago/cap/releases/tag/v0.1.1>
   - 发版流程已固化：改 `MARKETING_VERSION` + `CHANGELOG.md` → `git tag -a vX.Y.Z` → `git push origin vX.Y.Z`
+- [x] **v0.1.2 已发布**（2026-12-16）：版本 0.1.2 / build 3；包含 #37 截图时自动关闭历史窗口修复
+  - Release: <https://github.com/seago/cap/releases/tag/v0.1.2>
 
 ## 文档
 
