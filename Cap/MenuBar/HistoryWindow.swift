@@ -97,6 +97,14 @@ final class HistoryWindowController: NSWindowController {
         super.showWindow(sender)
     }
 
+    /// 开始截图前收起历史窗口（#37）：避免它排在桌面窗口之上挡住选区，或被截进画面。
+    /// 窗口控制器保留，下一次 `present()` 仍复用同一个窗口。
+    func dismissForCapture() {
+        previewController?.close()
+        previewController = nil
+        window?.close()
+    }
+
     // MARK: - 构建界面
 
     private func buildContent() {

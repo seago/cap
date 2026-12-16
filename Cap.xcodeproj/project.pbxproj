@@ -72,6 +72,7 @@
 		EF0000000000000000000012 /* UploadSettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF0000000000000000000002 /* UploadSettingsStore.swift */; };
 		EF0000000000000000000013 /* UploadServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF0000000000000000000003 /* UploadServiceTests.swift */; };
 		F30000000000000000000011 /* PinnedImageWindowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30000000000000000000001 /* PinnedImageWindowTests.swift */; };
+		F40000000000000000000011 /* HistoryWindowDismissTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40000000000000000000001 /* HistoryWindowDismissTests.swift */; };
 		EF0000000000000000000014 /* UploadCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF0000000000000000000004 /* UploadCoordinator.swift */; };
 		9D0000000000000000000011 /* ScrollStitcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D0000000000000000000001 /* ScrollStitcher.swift */; };
 		9D0000000000000000000012 /* ScrollStitcherTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D0000000000000000000002 /* ScrollStitcherTests.swift */; };
@@ -169,6 +170,7 @@
 		EF0000000000000000000002 /* UploadSettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadSettingsStore.swift; sourceTree = "<group>"; };
 		EF0000000000000000000003 /* UploadServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadServiceTests.swift; sourceTree = "<group>"; };
 		F30000000000000000000001 /* PinnedImageWindowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinnedImageWindowTests.swift; sourceTree = "<group>"; };
+		F40000000000000000000001 /* HistoryWindowDismissTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryWindowDismissTests.swift; sourceTree = "<group>"; };
 		EF0000000000000000000004 /* UploadCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UploadCoordinator.swift; sourceTree = "<group>"; };
 		9D0000000000000000000001 /* ScrollStitcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollStitcher.swift; sourceTree = "<group>"; };
 		9D0000000000000000000002 /* ScrollStitcherTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollStitcherTests.swift; sourceTree = "<group>"; };
@@ -393,6 +395,7 @@
 				AA4000000000000000000001 /* LocalizationTests.swift */,
 				EF0000000000000000000003 /* UploadServiceTests.swift */,
 				F30000000000000000000001 /* PinnedImageWindowTests.swift */,
+				F40000000000000000000001 /* HistoryWindowDismissTests.swift */,
 			);
 			path = CapTests;
 			sourceTree = "<group>";
@@ -633,6 +636,7 @@
 				AA4000000000000000000011 /* LocalizationTests.swift in Sources */,
 				EF0000000000000000000013 /* UploadServiceTests.swift in Sources */,
 				F30000000000000000000011 /* PinnedImageWindowTests.swift in Sources */,
+				F40000000000000000000011 /* HistoryWindowDismissTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

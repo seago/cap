@@ -75,6 +75,11 @@ final class MenuBarController: NSObject {
             : String(localized: "Cap · 缺少屏幕录制权限，点击查看")
     }
 
+    /// 收起菜单栏 popover（开始截图前调用，避免它遮挡选区/被截入画面，#37）。
+    func closePopover() {
+        popoverController.close()
+    }
+
     /// 截图保存成功后短暂显示对勾。
     func flashSaved() {
         guard let button = statusItem.button else { return }

@@ -164,6 +164,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             return
         }
 
+        dismissFloatingWindowsForCapture()
+
         let overlay = SelectionOverlayController()
         overlay.onCancel = { [weak self] in
             self?.selectionOverlay = nil
@@ -189,6 +191,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             return
         }
 
+        dismissFloatingWindowsForCapture()
+
         isSelectingScrollRegion = true
         let overlay = SelectionOverlayController()
         overlay.onCancel = { [weak self] in
@@ -204,6 +208,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         overlay.present()
         selectionOverlay = overlay
         Log.scroll.notice("Scroll region selection presented")
+    }
+
+    /// 截图开始前收起历史窗口与 popover（#37），避免它们排在桌面窗口之上挡住选区或被截入画面。
+    private func dismissFloatingWindowsForCapture() {
+        if historyWindowController?.window?.isVisible == true {
+            historyWindowController?.dismissForCapture()
+            Log.selection.notice("History window dismissed for capture")
+        }
+        menuBarController?.closePopover()
     }
 
     private func handleScrollSelection(_ target: SelectionTarget) {
